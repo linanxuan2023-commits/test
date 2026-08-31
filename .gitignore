@@ -1,0 +1,18 @@
+# Codex projectless workspace folders
+/work/
+/outputs/
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
